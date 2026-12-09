@@ -1,0 +1,21 @@
+# Child names and IDs: never push data or results to GitHub
+
+# Excel files (all results and inputs)
+*.xlsx
+*.xlsm
+*.xls
+~$*
+
+# Data (extract zip, team CSV) and anything derived from it
+data/
+output/
+work/
+*.zip
+*.csv
+*.csv.gz
+*.pkl
+*.log
+
+# Python
+__pycache__/
+*.pyc
